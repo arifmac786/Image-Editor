@@ -1,8 +1,10 @@
 :root{
     /* bg color */
      --bg-primary-color:rgb(17, 17, 17);
-     --bg-secondary-color:rgb(34, 34, 34);
+     --bg-secondary-color:rgb(50, 50, 50);
      --bg-active-color:rgb(233, 233, 233);
+     --bg-danger-color:rgb(200, 50, 50);
+     --bg-success-color:rgb(50, 200, 50);
 
      /* text colors */
      --text-primary-color:rgb(233, 233, 233);
