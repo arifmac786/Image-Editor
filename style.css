@@ -9,3 +9,14 @@ html,body{
     width: 100%;
      
 }
+
+main{
+    width: 100%;
+    background: red;
+
+}
+main section{
+    background: pink;
+    width: 100%;
+    padding: var(--padding-2xl);
+}
