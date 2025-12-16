@@ -146,4 +146,7 @@ main section .right .filters{
     gap: var(--gutter-md);
 }
 
- 
+ canvas{
+    max-width: 90%;
+    max-height: 80vh;
+ }

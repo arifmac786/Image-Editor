@@ -61,6 +61,9 @@ const filters = {
     }
 }
 const filterContainer = document.querySelector(".filters")
+const imageCanvas = document.querySelector('#image-canvas')
+const imageInput = document.querySelector('#image-input')
+const canvasCtx = imageCanvas.getContext("2d")
 
 function createFilterElement(name,unit = "%",value,min,max){
 
@@ -91,3 +94,21 @@ Object.keys(filters).forEach(filter => {
 
     filterContainer.appendChild(filterElement)
 });
+
+imageInput.addEventListener("change",(e)=>{
+    console.log("gg",e);
+    const file = e.target.files[0]
+    console.log(file);
+    const imagePlaceHolder = document.querySelector(".placeholder-image")
+    imagePlaceHolder.style.display = "none";
+
+    const img =  new Image()
+    img.src = URL.createObjectURL(file)
+    img.onload = ()=>{
+        imageCanvas.width=img.width
+        imageCanvas.height=img.height
+       canvasCtx.drawImage(img,0,0)
+    }
+    
+    
+})
